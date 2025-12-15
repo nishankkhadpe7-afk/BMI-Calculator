@@ -2,6 +2,11 @@
 
 An advanced Body Mass Index (BMI) Calculator built using Python. This project demonstrates clean architecture, GUI development with Tkinter, database integration using SQLite, and data visualization with Matplotlib.
 
+<img width="449" height="409" alt="image" src="https://github.com/user-attachments/assets/87ff8058-2873-484c-884f-ce3a969f301a" />
+<img width="442" height="407" alt="image" src="https://github.com/user-attachments/assets/3dfa8b24-8fe7-4356-8429-b9982225e5c5" />
+<img width="996" height="592" alt="image" src="https://github.com/user-attachments/assets/8a1ed524-e2c7-4e34-b799-db056072bbee" />
+
+
 # 📌 Features
 1. Calculate BMI using weight (kg) and height (m).
 2. Automatic Classification of BMI based on WHO standards.
@@ -14,6 +19,7 @@ An advanced Body Mass Index (BMI) Calculator built using Python. This project de
 
 
 # Project Structure
+
 
 ```text
 BMI-App
@@ -117,14 +123,3 @@ By working with this project, you will gain experience in:
 * **Clean Code Practices:** Implementing error handling and validation.
 
 ---
-
-## 🔮 Future Enhancements
-
-- [ ] Export data to CSV/Excel formats.
-- [ ] User authentication (Login/Signup).
-- [ ] Visual color indicators for BMI categories (Green for Normal, Red for Obese, etc.).
-- [ ] Web adaptation using Flask or FastAPI.
-- [ ] Mobile adaptation using Kivy.
-
----
-"# BMI-Calculator" 
